@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cineflix.id | Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo"><i class="fas fa-clapperboard"></i> Cine<span>Flix.id</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active"><i class="fas fa-house"></i> Home</a></li>
+            <li><a href="categories.html"><i class="fas fa-icons"></i> Categories</a></li>
+            <li><a href="watchlist.html"><i class="fas fa-bookmark"></i> Watchlist</a></li>
+        </ul>
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="search-input" placeholder="Search movies...">
+        </div>
+    </nav>
+    
+    <section class="hero-section">
+        <div class="hero-slider" id="hero-slider"></div>
+    </section>
+
+    <section id="content-title" style="padding: 0 6%;">
+        <h2 id="section-name"><i class="fas fa-fire" style="color: orange;"></i> Trending Now</h2>
+        <div class="movie-grid" id="movie-grid"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
